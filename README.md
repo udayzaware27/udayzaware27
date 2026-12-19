@@ -37,9 +37,4 @@ The city below is generated from real contribution activity across the last 12 m
 
 <p align="center"><img src="profile/city-3d.svg" width="100%" alt="Animated 3D city built from real GitHub contribution data"></p>
 
-## 🐟 Contribution fish tank
-The fish swims through empty contribution days and eats their food dots. Days with contributions remain untouched.
-
-<p align="center"><img src="profile/fish.svg" width="100%" alt="Animated fish tank based on the GitHub contribution graph"></p>
-
 <p align="center"><b>Building intelligent solutions with AI, one project at a time.</b></p>
