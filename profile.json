@@ -1,0 +1,80 @@
+{
+  "username": "udayzaware27",
+  "name": "Udaykumar Zaware",
+  "accent": "#ff914d",
+  "roles": [
+    "AI / ML Engineer",
+    "Computer Vision",
+    "Data Analytics"
+  ],
+  "chips": [
+    "Python · YOLO · OpenCV",
+    "Building practical AI"
+  ],
+  "headlines": [
+    "Building practical AI and Computer Vision solutions.",
+    "From annotated datasets to trained vision models.",
+    "Learning, building and shipping AI projects."
+  ],
+  "about": "Final-year Computer Engineering student focused on AI/ML and Computer Vision. Experienced in annotation, dataset preparation, object detection, segmentation and YOLO model training, with a foundation in SQL and data analytics.",
+  "now": "Exploring Machine Learning, Deep Learning and Computer Vision.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/udaykumar-zaware27",
+      "url": "https://www.linkedin.com/in/udaykumar-zaware27/"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "udayzaware.in",
+      "url": "https://udayzaware.in/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@udayzaware27",
+      "url": "https://github.com/udayzaware27"
+    }
+  ],
+  "work_subtitle": "AI, Computer Vision and data projects",
+  "projects": [
+    {
+      "repo": "VisionFit-AI",
+      "url": "https://github.com/udayzaware27/VisionFit-AI",
+      "description": "AI fitness trainer using pose estimation and repetition counting.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "EXCEL-End-To-End-Dashboard",
+      "url": "https://github.com/udayzaware27/EXCEL-End-To-End-Dashboard",
+      "description": "Interactive sales dashboard built with Excel and Power Query.",
+      "language": "Excel",
+      "language_color": "#217346"
+    },
+    {
+      "repo": "SQL_Online_Bookstore_Analysis",
+      "url": "https://github.com/udayzaware27/SQL_Online_Bookstore_Analysis",
+      "description": "Business analysis of bookstore data using PostgreSQL.",
+      "language": "SQL",
+      "language_color": "#e38c00"
+    },
+    {
+      "repo": "IPL-Data-Analysis-PowerBI",
+      "url": "https://github.com/udayzaware27/IPL-Data-Analysis-PowerBI",
+      "description": "Interactive IPL team and player analytics dashboard.",
+      "language": "Power BI",
+      "language_color": "#f2c811"
+    }
+  ],
+  "tools": [
+    "py",
+    "opencv",
+    "postgres",
+    "git",
+    "github",
+    "vscode"
+  ]
+}
