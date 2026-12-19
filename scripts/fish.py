@@ -14,7 +14,7 @@ from city import fetch, level
 
 P, S = 15, 12            # cell pitch, cell size
 GX, GY = 34, 62          # grid origin inside the panel
-SPEED = 68.0             # px per second: a calm swim
+SPEED = 68.0             # px per second: a calm swim; tuned for a relaxed loop
 SCALE = 1.25             # fish size
 ACCENT = "#d7ff3c"  # set with --accent
 
