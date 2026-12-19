@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -32,4 +36,5 @@ jobs:
           git add profile/city-3d.svg profile/fish.svg
           git diff --cached --quiet && exit 0
           git commit -m "Update contribution city and fish"
+          git pull --rebase origin main
           git push
