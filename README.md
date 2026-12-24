@@ -4,99 +4,63 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Final-year B.E. Computer Engineering student at Modern Education Society's Wadia College of Engineering, Pune.
-- 🤖 Focused on AI/ML Engineering and Computer Vision.
-- 👁️ Hands-on experience with image annotation, dataset preparation, object detection, segmentation and YOLO model training.
-- 📊 Experienced in Data Analytics, SQL, Excel, Power Query and Power BI.
-- 🧪 Interested in building, evaluating and deploying practical AI solutions.
-- 🌱 Continuously learning Python, Machine Learning, Deep Learning and Computer Vision.
+- 🎓 B.E. Computer Engineering student at Wadia College of Engineering, Pune (2027).
+- 🤖 Interested in AI/ML, Computer Vision and Data Analytics.
+- 🐍 Working with Python, NumPy, Pandas and SQL.
+- 📊 Experienced in Excel, Power Query and Power BI.
+- 👁️ Hands-on experience with YOLO, OpenCV and Roboflow.
+- 🚀 Passionate about building practical AI and data-driven solutions.
 
 ## 💼 Professional Experience
 
-**AI Trainee | AI Unika Technologies Pvt. Ltd.**
+**AI Intern | AI Unika Technologies Pvt. Ltd.**
+`May 2026 – November 2026`
 
-`23 May 2026 – 30 November 2026`
-
-- Worked on image annotation and computer vision dataset preparation.
-- Supported object detection, segmentation, masking, counting and tracking workflows.
-- Worked with YOLO-based model training and testing.
-- Used Python, Roboflow and computer vision tools.
-- Focused on annotation quality and dataset preparation for AI model development.
+- Worked on Computer Vision projects using Python and YOLO.
+- Supported object detection, masking, counting and tracking.
+- Gained practical experience in model training and testing.
 
 ## 🧰 Technical Skills
 
-### Programming & Database
+### Programming & Libraries
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+`Data Structures` `Data Manipulation` `Array Operations` `Data Analysis`
+
+### Data Analytics & Database
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+`Data Cleaning` `Data Preprocessing` `EDA` `SQL Joins` `Subqueries` `Aggregate Functions` `Pivot Tables` `DAX` `KPI Development` `Data Visualization` `Dashboard Development`
 
 ### AI / Machine Learning / Computer Vision
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Roboflow](https://img.shields.io/badge/Roboflow-6706CE?style=for-the-badge)
 
-`Machine Learning` `Deep Learning` `Object Detection` `Image Segmentation` `Object Tracking` `Image Annotation` `Model Training` `Model Evaluation`
+`Machine Learning Fundamentals` `Model Training` `Model Evaluation` `Image Preprocessing` `Object Detection` `Object Tracking`
 
-### Data Analytics & Visualization
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
-
-`Advanced Excel` `Power Query` `Power BI` `DAX` `Data Cleaning` `Data Visualization` `Dashboard Development`
-
-### Development Tools
+### Development Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![pgAdmin](https://img.shields.io/badge/pgAdmin-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-`Git` `GitHub` `Git LFS` `VS Code` `pgAdmin`
-
----
+`Version Control` `Database Management` `Development Environment`
 
 ## 🚀 Featured Projects
 
-### 1. VisionFit-AI
-
-**AI-Powered Fitness Trainer | YOLO-Pose**
-
-- Exercise recognition using pose estimation.
-- Repetition counting.
-- Exercise form assessment.
-
-[View Project](https://github.com/udayzaware27/VisionFit-AI)
-
-### 2. Excel End-to-End Sales Dashboard
-
-**Excel | Power Query | Pivot Tables**
-
-- Built an interactive sales dashboard.
-- Cleaned and transformed data using Power Query.
-- Developed KPIs and business visualizations.
-- Implemented interactive charts and slicers.
-
-[View Project](https://github.com/udayzaware27/EXCEL-End-To-End-Dashboard)
-
-### 3. Online Bookstore Data Analysis
-
-**PostgreSQL | SQL**
-
-- Analyzed Books, Customers and Orders datasets.
-- Used JOINs, GROUP BY, HAVING and subqueries.
-- Explored business questions using SQL queries.
-
-[View Project](https://github.com/udayzaware27/SQL_Online_Bookstore_Analysis)
-
-### 4. IPL Data Analysis Dashboard
-
-**Power BI | DAX | Data Visualization**
-
-- Developed an interactive IPL analytics dashboard.
-- Analyzed team performance and player statistics.
-- Created KPI cards, charts and interactive slicers.
-
-[View Project](https://github.com/udayzaware27/IPL-Data-Analysis-PowerBI)
-
----
+- **[VisionFit-AI](https://github.com/udayzaware27/VisionFit-AI)** – AI fitness trainer using YOLO-Pose for exercise recognition, rep counting, and form assessment.
+- **[Excel Sales Dashboard](https://github.com/udayzaware27/EXCEL-End-To-End-Dashboard)** – Interactive sales dashboard using Excel, Power Query, Pivot Tables, and KPIs.
+- **[Online Bookstore Analysis](https://github.com/udayzaware27/SQL_Online_Bookstore_Analysis)** – PostgreSQL-based analysis using SQL queries, JOINs, and subqueries.
+- **[IPL Data Analysis](https://github.com/udayzaware27/IPL-Data-Analysis-PowerBI)** – Interactive Power BI dashboard analyzing IPL teams, players, and performance.
 
 ## 📚 Currently Learning
 
@@ -107,20 +71,6 @@
 - Computer Vision Architectures.
 - AI Model Evaluation and Deployment.
 
-## 🎓 Education
-
-**Bachelor of Engineering – Computer Engineering**
-
-Modern Education Society's Wadia College of Engineering, Pune.
-
-`2023 – 2027`
-
-## 📜 Certifications
-
-- Advanced Excel Mastery
-- Power Query Mastery
-- SQL (PostgreSQL) Mastery
-- Git & GitHub – Version Control
 
 ---
 
@@ -138,19 +88,3 @@ Modern Education Society's Wadia College of Engineering, Pune.
 
 ---
 
-## 🤝 Let's Connect
-
-I'm interested in **AI/ML Engineering, Computer Vision and Python development opportunities**, including internships and entry-level roles.
-
-- 🌐 Portfolio: [udayzaware.in](https://udayzaware.in/)
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/udaykumar-zaware27/)
-- 📧 Email: [udayzaware09@gmail.com](mailto:udayzaware09@gmail.com)
-- 🐙 GitHub: [udayzaware27](https://github.com/udayzaware27)
-
-<div align="center">
-
-### Thanks for visiting my profile! ⭐
-
-**Turning ideas into intelligent solutions with AI.**
-
-</div>
