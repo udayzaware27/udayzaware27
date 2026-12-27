@@ -38,8 +38,9 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
-`Data Structures` `Data Manipulation` `Array Operations` `Data Analysis`
+`Data Manipulation` `Array Operations` `Data Analysis`
 
 ### Data Analytics & Database
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -48,7 +49,7 @@
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-`Data Cleaning` `Data Preprocessing` `EDA` `SQL Joins` `Subqueries` `Aggregate Functions` `Pivot Tables` `DAX` `KPI Development` `Data Visualization` `Dashboard Development`
+`Data Cleaning` `Data Preprocessing` `EDA`  `DAX` `Data Visualization` `Dashboard Development`
 
 ### AI / Machine Learning / Computer Vision
 ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
